@@ -1,0 +1,215 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10251d">
+  <meta name="description" content="A ritual worth savoring. Discover Atelier Tea's rare leaves, considered blends and the quiet luxury of a cup made with intention.">
+  <title>Atelier Tea — A Ritual Worth Savoring</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/scene-layout.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Atelier Tea home"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">ATELIER <i>TEA</i></span></a>
+    <nav class="primary-nav" aria-label="Main navigation">
+      <a href="#origin">Our origin</a>
+      <a href="#story">Our craft</a>
+      <a href="#ritual">The ritual</a>
+      <a href="#collection">Our teas</a>
+      <a href="#journal">Journal</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-action" href="#collection">Discover the collection <span aria-hidden="true">↗</span></a>
+      <button id="cart-open" class="cart-toggle" type="button" aria-haspopup="dialog" aria-controls="cart-dialog" aria-expanded="false" aria-label="Open shopping bag, 0 items">Bag <span id="cart-count" aria-live="polite">0</span></button>
+    </div>
+  </header>
+
+  <dialog id="cart-dialog" class="cart-dialog" aria-labelledby="cart-title">
+    <div class="cart-heading">
+      <div><p class="eyebrow">A MOMENT FOR YOURSELF</p><h2 id="cart-title">Your tea bag</h2></div>
+      <button id="cart-close" class="cart-close" type="button" aria-label="Close shopping bag">×</button>
+    </div>
+    <p id="cart-empty" class="cart-empty">Your bag is waiting for its first pour.</p>
+    <ul id="cart-items" class="cart-items" aria-live="polite"></ul>
+    <div class="cart-subtotal"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div>
+    <button id="cart-continue" class="cart-continue" type="button">Continue exploring <span aria-hidden="true">↗</span></button>
+  </dialog>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy-wrap">
+        <p class="eyebrow"><span class="eyebrow-rule"></span>LEAVES WITH A POINT OF VIEW</p>
+        <h1 id="hero-title">A Ritual<br>Worth <em>Savoring.</em></h1>
+        <p class="hero-copy">Rare leaves, thoughtfully sourced. Discover the quiet luxury of a cup made with intention.</p>
+        <a class="button button-light" href="#collection">Explore our teas <span aria-hidden="true">↗</span></a>
+        <p class="hero-note">Small-batch teas <span>·</span> Naturally exceptional</p>
+      </div>
+      <!-- Three.js hero host: preserve this region and mount the renderer in #hero-3d-canvas-root. -->
+      <div id="hero-3d-container" class="hero-art scene-host hero-3d-scene" aria-label="Hero 3D tea vessel scene">
+        <span class="art-orbit orbit-one" aria-hidden="true"></span><span class="art-orbit orbit-two" aria-hidden="true"></span>
+        <span class="hero-botanical-leaf hero-leaf-one scene-fallback" aria-hidden="true"></span>
+        <span class="hero-botanical-leaf hero-leaf-two scene-fallback" aria-hidden="true"></span>
+        <span class="hero-botanical-leaf hero-leaf-three scene-fallback" aria-hidden="true"></span>
+        <span class="hero-botanical-leaf hero-leaf-four scene-fallback" aria-hidden="true"></span>
+        <div class="tea-tin hero-tin tin-jade scene-fallback" role="img" aria-label="Atelier Tea Jade Reserve premium forest-green tin"><span class="tin-lid"></span><span class="tin-body"><span class="tin-brand">ATELIER</span><span class="tin-brand-sub">TEA</span><span class="tin-rule"></span><span class="tin-name">JADE<br>RESERVE</span><span class="tin-detail">JAPANESE GREEN TEA</span><span class="tin-seal">A · T</span></span></div>
+        <div class="hero-cup-fallback scene-fallback" role="img" aria-label="Steaming cup of Atelier Jade Reserve tea"><span class="hero-steam-line steam-one"></span><span class="hero-steam-line steam-two"></span><span class="hero-steam-line steam-three"></span><span class="hero-cup-handle"></span><span class="hero-cup-rim"></span><span class="hero-cup-tea"></span><span class="hero-cup-body"></span></div>
+        <!-- Transparent canvas mount; fallback tin, tea cup, and leaves show until successful WebGL render. -->
+        <div id="hero-3d-canvas-root" class="model-slot model-slot-hero three-scene-target" aria-hidden="true"></div>
+        <p class="art-caption">THE DAILY RITUAL <span>01 / 04</span></p>
+      </div>
+      <a class="scroll-cue" href="#origin"><span></span>SCROLL TO SAVOR</a>
+    </section>
+
+    <section class="origin section-wrap" id="origin" aria-labelledby="origin-title">
+      <div class="origin-copy">
+        <p class="eyebrow"><span class="eyebrow-rule"></span>WHERE THE LEAF BEGINS</p>
+        <h2 id="origin-title">Grown slowly.<br><em>Found in stillness.</em></h2>
+        <p>High in the mist-covered gardens of Uji, spring arrives as a softer green. We choose each leaf at its most fragrant, then let the season speak for itself.</p>
+        <a class="text-link origin-link" href="#story">A sense of place <span aria-hidden="true">→</span></a>
+        <div class="origin-coordinates"><span>34°53′ N</span><span>·</span><span>135°48′ E</span><span class="coordinates-label">UJI, KYOTO</span></div>
+      </div>
+      <div id="origin-3d-container" class="origin-art scene-host" aria-label="Three-dimensional porcelain tea cup and floating tea leaves">
+        <span class="origin-halo" aria-hidden="true"></span>
+        <div id="origin-3d-canvas-root" class="three-scene-target" aria-hidden="true"></div>
+        <div class="origin-cup-fallback scene-fallback" role="img" aria-label="Porcelain cup of freshly brewed green tea"><span class="cup-handle"></span><span class="cup-rim"></span><span class="cup-tea"></span><span class="cup-foot"></span></div>
+        <span class="origin-art-caption">FIRST FLUSH <span>01 / ORIGIN</span></span>
+      </div>
+    </section>
+
+    <section class="craft section-wrap" id="story" aria-labelledby="craft-title">
+      <div class="craft-image" aria-label="Reserved space for a future 3D tea garden scene">
+        <img class="craft-photo" src="https://images.unsplash.com/photo-1759147833468-4f03d60bfff3?auto=format&amp;fit=crop&amp;fm=jpg&amp;q=80&amp;w=1800" alt="Misty green tea plantation at golden hour" loading="lazy"><div id="story-leaves-canvas-root" class="model-slot model-slot-craft three-scene-target" aria-hidden="true"></div>
+        <span class="image-index">FIG. 01 <span>—</span> ORIGIN</span>
+      </div>
+      <div class="craft-copy">
+        <p class="eyebrow"><span class="eyebrow-rule"></span>ROOTED IN RITUAL</p>
+        <h2 id="craft-title">Good tea asks<br>for <em>nothing but time.</em></h2>
+        <p class="craft-description">We follow the leaf from garden to cup, partnering with growers who honor the land and the craft. Every harvest has a place, a season, and a story worth slowing down for.</p>
+        <a class="text-link" href="#journal">The Atelier approach <span aria-hidden="true">→</span></a>
+        <div class="craft-signature"><span class="signature-line"></span><span>Considered at every step</span></div>
+      </div>
+    </section>
+
+    <section class="ritual section-wrap" id="ritual" aria-labelledby="ritual-title">
+      <div class="ritual-copy">
+        <p class="eyebrow"><span class="eyebrow-rule"></span>THE CHAI RITUAL</p>
+        <h2 id="ritual-title">A little patience.<br><em>A lovelier cup.</em></h2>
+        <p class="ritual-intro">Follow a pot of spiced tea from the first simmer to the final pour. Choose a step or move through the ritual at your own pace.</p>
+        <div class="ritual-step-list" role="group" aria-label="Chai making steps">
+          <button class="ritual-step-button is-current" type="button" data-ritual-step="0" aria-pressed="true"><span>01</span> Warm water</button>
+          <button class="ritual-step-button" type="button" data-ritual-step="1" aria-pressed="false"><span>02</span> Add tea & spice</button>
+          <button class="ritual-step-button" type="button" data-ritual-step="2" aria-pressed="false"><span>03</span> Simmer with milk</button>
+          <button class="ritual-step-button" type="button" data-ritual-step="3" aria-pressed="false"><span>04</span> Pour and savor</button>
+        </div>
+        <div class="ritual-step-detail" aria-live="polite" aria-atomic="true">
+          <p id="ritual-step-count">STEP 01 <span>—</span> 04</p>
+          <h3 id="ritual-step-heading">Begin with a gentle simmer.</h3>
+          <p id="ritual-step-description">Warm fresh water with crushed cardamom until the first fragrant wisps rise.</p>
+        </div>
+        <div class="ritual-navigation">
+          <button id="ritual-previous" class="ritual-arrow" type="button" aria-label="Previous chai making step">←</button>
+          <button id="ritual-next" class="ritual-next" type="button">Next step <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      <div id="ritual-3d-container" class="ritual-art scene-host" aria-label="Interactive 3D chai preparation scene">
+        <div id="ritual-3d-canvas-root" class="three-scene-target" aria-hidden="true"></div>
+        <div class="ritual-fallback-objects scene-fallback" aria-hidden="true">
+          <div class="ritual-kettle-fallback"><span class="ritual-kettle-lid"></span><span class="ritual-kettle-body"></span><span class="ritual-kettle-handle"></span><span class="ritual-kettle-spout"></span></div>
+          <div class="ritual-cup-fallback"><span class="ritual-cup-steam"></span><span class="ritual-cup-rim"></span><span class="ritual-cup-tea"></span></div>
+          <span class="ritual-leaf-fallback ritual-leaf-a"></span><span class="ritual-leaf-fallback ritual-leaf-b"></span><span class="ritual-leaf-fallback ritual-leaf-c"></span>
+        </div>
+        <p class="ritual-scene-caption"><span id="ritual-scene-status" aria-live="polite">WATER & CARDAMOM</span><span>ATELIER · THE RITUAL</span></p>
+      </div>
+    </section>
+
+    <section class="collection section-wrap" id="collection" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-rule"></span>THE FIRST POUR</p><h2 id="collection-title">Find your <em>stillness.</em></h2></div>
+        <a class="text-link collection-link" href="#journal">View all teas <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="blend-showcase">
+        <div class="blend-copy">
+          <p class="eyebrow"><span class="eyebrow-rule"></span>THE COLLECTION</p>
+          <h3>Four blends.<br><em>One ritual.</em></h3>
+          <div class="blend-choice-list" role="tablist" aria-label="Choose a featured Atelier tea">
+            <button class="blend-choice is-selected" type="button" role="tab" aria-selected="true" data-blend-choice="jade"><span>01</span> Jade Reserve</button>
+            <button class="blend-choice" type="button" role="tab" aria-selected="false" data-blend-choice="golden-hour"><span>02</span> Golden Hour</button>
+            <button class="blend-choice" type="button" role="tab" aria-selected="false" data-blend-choice="rose-no-8"><span>03</span> Rose No. 8</button>
+            <button class="blend-choice" type="button" role="tab" aria-selected="false" data-blend-choice="afterglow"><span>04</span> Afterglow</button>
+          </div>
+          <div class="blend-detail" aria-live="polite" aria-atomic="true">
+            <p id="blend-category">CEREMONIAL GREEN · UJI</p>
+            <h4 id="blend-name">Jade Reserve</h4>
+            <p id="blend-description">Spring-picked leaves with a clear, softly sweet finish. A quiet moment from the first pour.</p>
+            <p id="blend-notes">GREEN · FLORAL · SPRING</p>
+          </div>
+          <div class="blend-purchase">
+            <p id="blend-price">₹499 <span>· 100 g</span></p>
+            <button id="featured-add-to-cart" class="add-to-cart" type="button" data-cart-add="jade" aria-label="Add Jade Reserve to your bag">Add to bag <span aria-hidden="true">＋</span></button>
+          </div>
+        </div>
+        <div id="collection-3d-container" class="blend-stage scene-host" aria-label="Interactive display of four Atelier tea tins">
+          <span class="blend-stage-glow" aria-hidden="true"></span>
+          <div id="collection-3d-canvas-root" class="three-scene-target" aria-hidden="true"></div>
+          <div class="blend-fallback-products scene-fallback" aria-hidden="true">
+            <div class="tea-tin tin-jade blend-fallback-tin blend-fallback-one"><span class="tin-lid"></span><span class="tin-body"><span class="tin-brand">ATELIER</span><span class="tin-brand-sub">TEA</span><span class="tin-rule"></span><span class="tin-name">JADE<br>RESERVE</span><span class="tin-detail">GREEN · UJI</span></span></div>
+            <div class="tea-tin tin-amber blend-fallback-tin blend-fallback-two"><span class="tin-lid"></span><span class="tin-body"><span class="tin-brand">ATELIER</span><span class="tin-brand-sub">TEA</span><span class="tin-rule"></span><span class="tin-name">GOLDEN<br>HOUR</span><span class="tin-detail">OOLONG</span></span></div>
+            <div class="tea-tin tin-rose blend-fallback-tin blend-fallback-three"><span class="tin-lid"></span><span class="tin-body"><span class="tin-brand">ATELIER</span><span class="tin-brand-sub">TEA</span><span class="tin-rule"></span><span class="tin-name">ROSE<br>NO. 8</span><span class="tin-detail">FLORAL BLACK</span></span></div>
+            <div class="tea-tin tin-night blend-fallback-tin blend-fallback-four"><span class="tin-lid"></span><span class="tin-body"><span class="tin-brand">ATELIER</span><span class="tin-brand-sub">TEA</span><span class="tin-rule"></span><span class="tin-name">AFTER<br>GLOW</span><span class="tin-detail">EVENING INFUSION</span></span></div>
+          </div>
+          <p class="blend-stage-caption"><span>FOUR LEAVES, FOUR STORIES</span><span>01 / 04</span></p>
+        </div>
+      </div>
+      <!-- Product scene mounts: #product-3d-root-* targets sit inside each matching #product-display-* area. -->
+      <div class="product-grid">
+        <article class="product-card">
+          <a id="product-display-jade" class="product-visual product-scene-host visual-jade" href="#journal" aria-label="Discover Jade Reserve green tea">
+            <span class="product-number">01</span><img class="product-image" src="https://waterlootea.com/cdn/shop/products/Jasmine_Green_Loose_Leaf_Tea.jpg?v=1737631425" alt="Curled green tea leaves with jasmine blossoms" loading="lazy"><div class="tea-tin product-tin tin-jade scene-fallback" role="img" aria-label="Jade Reserve forest-green tea tin"><span class="tin-lid"></span><span class="tin-body"><span class="tin-brand">ATELIER</span><span class="tin-brand-sub">TEA</span><span class="tin-rule"></span><span class="tin-name">JADE<br>RESERVE</span><span class="tin-detail">GREEN · UJI</span></span></div><div id="product-3d-root-jade" class="model-slot model-slot-product model-slot-jade three-scene-target" aria-hidden="true"></div><span class="product-tag">BESTSELLER</span>
+          </a>
+          <div class="product-info"><div><p class="product-type">CEREMONIAL GREEN</p><h3>Jade Reserve</h3></div><span class="product-price">₹499</span></div>
+          <p class="product-detail">Spring-picked · Uji, Japan</p>
+          <button class="add-to-cart" type="button" data-cart-add="jade" aria-label="Add Jade Reserve to your bag">Add to bag <span aria-hidden="true">＋</span></button>
+        </article>
+        <article class="product-card">
+          <a id="product-display-golden-hour" class="product-visual product-scene-host visual-amber" href="#journal" aria-label="Discover Golden Hour oolong tea">
+            <span class="product-number">02</span><img class="product-image" src="https://s3.tea-ru.ru/03aca5b5-1630-4964-8ab8-2d4eeec9ff85-orig.webp" alt="Hand-rolled dark oolong tea leaves" loading="lazy"><div class="tea-tin product-tin tin-amber scene-fallback" role="img" aria-label="Golden Hour premium oolong tea tin"><span class="tin-lid"></span><span class="tin-body"><span class="tin-brand">ATELIER</span><span class="tin-brand-sub">TEA</span><span class="tin-rule"></span><span class="tin-name">GOLDEN<br>HOUR</span><span class="tin-detail">ORCHID OOLONG</span></span></div><div id="product-3d-root-golden-hour" class="model-slot model-slot-product model-slot-golden-hour three-scene-target" aria-hidden="true"></div>
+          </a>
+          <div class="product-info"><div><p class="product-type">ORCHID OOLONG</p><h3>Golden Hour</h3></div><span class="product-price">₹699</span></div>
+          <p class="product-detail">Slow-roasted · Alishan, Taiwan</p>
+          <button class="add-to-cart" type="button" data-cart-add="golden-hour" aria-label="Add Golden Hour to your bag">Add to bag <span aria-hidden="true">＋</span></button>
+        </article>
+        <article class="product-card">
+          <a id="product-display-rose-no-8" class="product-visual product-scene-host visual-rose" href="#journal" aria-label="Discover Rose No. 8 black tea">
+            <span class="product-number">03</span><img class="product-image" src="https://svtea.com/cdn/shop/products/RoseCongouBlk_xl_6a55fad6-a785-45dd-9377-3c69eef20695.jpg?v=1655314441&amp;width=900" alt="Black tea leaves blended with rose petals" loading="lazy"><div class="tea-tin product-tin tin-rose scene-fallback" role="img" aria-label="Rose No. 8 floral black tea tin"><span class="tin-lid"></span><span class="tin-body"><span class="tin-brand">ATELIER</span><span class="tin-brand-sub">TEA</span><span class="tin-rule"></span><span class="tin-name">ROSE<br>NO. 8</span><span class="tin-detail">FLORAL BLACK</span></span></div><div id="product-3d-root-rose-no-8" class="model-slot model-slot-product model-slot-rose-no-8 three-scene-target" aria-hidden="true"></div>
+          </a>
+          <div class="product-info"><div><p class="product-type">FLORAL BLACK</p><h3>Rose No. 8</h3></div><span class="product-price">₹599</span></div>
+          <p class="product-detail">Petal-kissed · Darjeeling, India</p>
+          <button class="add-to-cart" type="button" data-cart-add="rose-no-8" aria-label="Add Rose No. 8 to your bag">Add to bag <span aria-hidden="true">＋</span></button>
+        </article>
+        <article class="product-card">
+          <a id="product-display-afterglow" class="product-visual product-scene-host visual-night" href="#journal" aria-label="Discover Afterglow herbal infusion">
+            <span class="product-number">04</span><img class="product-image" src="https://waltersbay.com/cdn/shop/collections/Chamomile-2-1_1200x630.jpg?v=1603911862" alt="Golden chamomile infusion surrounded by dried flowers" loading="lazy"><div class="tea-tin product-tin tin-night scene-fallback" role="img" aria-label="Afterglow evening infusion tea tin"><span class="tin-lid"></span><span class="tin-body"><span class="tin-brand">ATELIER</span><span class="tin-brand-sub">TEA</span><span class="tin-rule"></span><span class="tin-name">AFTER<br>GLOW</span><span class="tin-detail">EVENING INFUSION</span></span></div><div id="product-3d-root-afterglow" class="model-slot model-slot-product model-slot-afterglow three-scene-target" aria-hidden="true"></div>
+          </a>
+          <div class="product-info"><div><p class="product-type">EVENING INFUSION</p><h3>Afterglow</h3></div><span class="product-price">₹449</span></div>
+          <p class="product-detail">Caffeine-free · A quiet blend</p>
+          <button class="add-to-cart" type="button" data-cart-add="afterglow" aria-label="Add Afterglow to your bag">Add to bag <span aria-hidden="true">＋</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing-note" id="journal"><p class="eyebrow">MAKE ROOM FOR A LITTLE STILLNESS</p><p>For the moments that are <em>yours alone.</em></p><a class="button button-light" href="#collection">Find your tea <span aria-hidden="true">↗</span></a></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name">ATELIER <i>TEA</i></span></a><p>Leaves with a point of view.</p><span>© 2026 ATELIER TEA</span></footer>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/tea-making.js"></script>
+</body>
+</html>
+
+
+
+

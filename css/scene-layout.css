@@ -1,0 +1,104 @@
+﻿/* Integration hooks for future Three.js canvases. No scene code lives here. */
+#hero-3d-container,
+.scene-host,
+.product-scene-host {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.three-scene-target {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+.three-scene-target canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.scene-fallback {
+  z-index: 1;
+}
+
+.product-scene-host .product-image { z-index: 0; }
+.product-scene-host .product-number,
+.product-scene-host .product-tag { z-index: 4; }
+
+/* Named hero integration root; existing fallback tin stays underneath. */
+#hero-3d-canvas-root {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+}
+
+
+/* Hero renderer canvas: transparent so the static fallback stays beneath it. */
+#hero-3d-canvas-root {
+  overflow: hidden;
+  pointer-events: none;
+}
+
+#hero-3d-canvas-root canvas {
+  width: 100%;
+  height: 100%;
+}
+
+#hero-3d-container .art-caption {
+  z-index: 4;
+}
+
+#hero-3d-container[data-scene-ready="true"] .hero-tin.scene-fallback {
+  visibility: hidden;
+}
+
+#hero-3d-container[data-scene-ready="false"] .hero-tin.scene-fallback {
+  visibility: visible;
+}
+
+/* Additional low-cost scenes use the same canvas containment rules. */
+.origin-art { position: relative; isolation: isolate; overflow: hidden; }
+#origin-3d-canvas-root,
+#story-leaves-canvas-root {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  overflow: hidden;
+  pointer-events: none;
+}
+#origin-3d-container[data-scene-ready="true"] .origin-cup-fallback { visibility: hidden; }
+#origin-3d-container[data-scene-ready="false"] .origin-cup-fallback { visibility: visible; }
+.product-scene-host .model-slot-product { z-index: 3; pointer-events: none; }
+.product-scene-host[data-scene-ready="true"] .product-tin.scene-fallback { visibility: hidden; }
+#ritual-3d-container[data-scene-ready="true"] .ritual-fallback-objects { visibility: hidden; }
+#ritual-3d-container[data-scene-ready="false"] .ritual-fallback-objects { visibility: visible; }
+#collection-3d-container[data-scene-ready="true"] .blend-fallback-products { visibility: hidden; }
+#collection-3d-container[data-scene-ready="false"] .blend-fallback-products { visibility: visible; }
+
+.scroll-scene {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  background: #0f1f17;
+}
+.scroll-scene video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.scene-text {
+  position: absolute;
+  left: 8%;
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: 420px;
+  color: #f3ead7;
+  z-index: 2;
+}
